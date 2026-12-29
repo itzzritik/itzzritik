@@ -14,7 +14,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/portrait-dark.svg">
-  <img src="./assets/portrait-light.svg" width="49%" alt="ASCII portrait of Ritik Srivastava, Full Stack Developer">
+  <img src="./assets/portrait-light.svg" width="49%" alt="ASCII portrait of Ritik Srivastava, Senior Software Engineer">
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg">
@@ -27,7 +27,7 @@
 <h3><code>ritik@github ~ $ cat about.md</code></h3>
 
 <p>
-<b>Ritik Srivastava</b> · Full Stack Developer at <b>Adeptmind</b> · Bengaluru, India<br>
+<b>Ritik Srivastava</b> · Senior Software Engineer at <b>Adeptmind</b> · Bengaluru, India<br>
 Full Stack Engineer specializing in scalable web applications, AI powered systems, and high performance infrastructure with TypeScript, React, Node, Python, Go.<br>
 Previously at Plivo, Societe Generale Global Solution Centre and Postman.
 </p>
